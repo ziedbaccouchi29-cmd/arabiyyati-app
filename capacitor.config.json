@@ -1,0 +1,6 @@
+{
+  "appId": "com.arabiyyati.app",
+  "appName": "عربيّتي",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
